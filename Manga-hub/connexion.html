@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Natu's.fr</title>
+    <link rel="stylesheet" href="connexion.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="media-queries.css">
+</head>
+
+<body>
+<header>
+  <nav>
+       <div class="nav-left">
+          <h1 class="natu">
+           <a href="index.html">Natu's</a>
+          </h1>
+       </div>
+
+          <div class="nav-right">
+            <ul class="burgerbutton">
+             <li><a href="inscription.html">Inscription</a></li>
+             <li><a href="connexion.html">Connexion</a></li>
+            </ul>
+          <ul class="burgerbutton2">
+            <li><a href="apropos.html">A propos</a></li>
+            <li><a href="#" class="disabled-link">Parametres</a></li>
+          </ul>
+            <form class="search-bar">
+                <input type="text" placeholder="Rechercher un manga..." />
+                <button type="submit">  </button>
+            </form>
+            <button class="menu-btn">&#9776;</button>
+         </div>
+  </nav>
+</header>
+
+ <main>
+    <section class="connexion-section">
+    <h2>Connexion</h2>
+    <form class="connexion-form" autocomplete="off">
+      <label for="email">Adresse e-mail</label>
+      <input type="email" id="email" name="email" placeholder="exemple@mail.com" required>
+
+      <label for="password">Mot de passe</label>
+      <input type="password" id="password" name="password" placeholder="Votre mot de passe" required>
+
+      <button type="submit">Se connecter</button>
+      <p class="inscription-lien">
+        Pas encore de compte ? <a href="inscription.html">Inscrivez-vous</a>
+      </p>
+    </form>
+  </section>
+    
+ </main>
+
+ <footer>
+        <p>© 2024 Manga Hub. Tous droits réservés.</p>
+ </footer>
+
+<script>
+  const gauche = document.querySelector(".fleche.gauche");
+  const droite = document.querySelector(".fleche.droite");
+  const liste = document.querySelector(".mangas");
+
+  gauche.addEventListener("click", () => {
+    liste.scrollBy({ left: -800, behavior: "smooth" });
+  });
+
+  droite.addEventListener("click", () => {
+    liste.scrollBy({ left: 800, behavior: "smooth" });
+  });
+</script>
+
+<script>
+const menuBtn = document.querySelector(".menu-btn");
+const menu1 = document.querySelector(".burgerbutton");
+const menu2 = document.querySelector(".burgerbutton2");
+
+menuBtn.addEventListener("click", () => {
+  if (!menu1.classList.contains("show")) {
+    menu1.classList.add("show");
+    setTimeout(() => {
+      menu2.classList.add("show");
+    }, 110); 
+  } else {
+    menu2.classList.remove("show");
+    setTimeout(() => {
+      menu1.classList.remove("show");
+    }, 110); 
+  }
+});
+
+//burger de gauche
+const menuBtnLeft = document.querySelector('.menu-btn-left');
+const dropdownLeft = document.querySelector('.dropdown-left');
+
+menuBtnLeft.addEventListener('click', () => {
+  dropdownLeft.classList.toggle('show');
+});
+
+// Optionnel : refermer le menu si on clique ailleurs
+document.addEventListener('click', (e) => {
+  if (!menuBtnLeft.contains(e.target) && !dropdownLeft.contains(e.target)) {
+    dropdownLeft.classList.remove('show');
+  }
+});
+</script>
+
+<div class="error-toast" id="errorToast">
+  Vous devez vous connecter pour accéder à cette fonctionnalité.
+</div>
+
+<script>
+  // Sélectionne tous les liens à désactiver (sauf "Connexion" et "Inscription")
+  const linksToDisable = document.querySelectorAll(
+    'a[href="#"]:not([href="connexion.html"]):not([href="inscription.html"])'
+  );
+
+  const toast = document.getElementById('errorToast');
+
+  linksToDisable.forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      // Affiche le toast
+      toast.style.opacity = '1';
+      toast.style.pointerEvents = 'auto';
+      // Cache après 3 secondes
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.pointerEvents = 'none';
+      }, 3000);
+    });
+  });
+</script>
+
+
+</body>
+</html>

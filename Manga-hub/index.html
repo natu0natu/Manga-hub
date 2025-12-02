@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Natu's.fr</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="media-queries.css">
+</head>
+
+<body>
+<header>
+  <nav>
+       <div class="nav-left">
+          <h1 class="natu">
+           <a href="index.html">Natu's</a>
+          </h1>
+       </div>
+
+          <div class="nav-right">
+            <ul class="burgerbutton">
+             <li><a href="connexion.html">Connexion</a></li>
+              <li><a href="profile.html">Profile</a></li>
+            </ul>
+          <ul class="burgerbutton2">
+            <li><a href="apropos.html">A propos</a></li>
+            <li><a href="parametres.html">Parametres</a></li>
+          </ul>
+            <form class="search-bar">
+                <input type="text" placeholder="Rechercher un manga..." />
+                <button type="submit"> </button>
+            </form>
+            <button class="menu-btn">&#9776;</button>
+         </div>
+  </nav>
+</header>
+
+ <main>
+  <section class="presentation">
+    <h2>Deviens membre de Natu's</h2>
+    <p>Tu pourras découvrir, noter, partager tous tes mangas préférés</p>
+    <p>Et bien d'autres...</p>
+  </section> 
+    <section class="liste-mangas">
+     <h3>Mangas populaires</h3>
+        <button class="fleche gauche">&#10094;</button>
+        <div class="mangas">
+        <div class="manga">
+        <img src="covers mangas\fairytail.jpg" alt="Manga 1">
+        <p>Fairy tail</p>
+        </div>
+        <div class="manga">
+        <img src="mangjpga2." alt="Manga 2">
+        <p>Manga 2</p>
+        </div>
+        <div class="manga">
+        <img src="manga3.jpg" alt="Manga 3">
+        <p>Manga 3</p>
+        </div>
+        <div class="manga">
+        <img src="manga4.jpg" alt="Manga 4">
+        <p>Manga 4</p>
+        </div>
+        <div class="manga">
+        <img src="manga5.jpg" alt="Manga 5">
+        <p>Manga 5</p>
+        </div>
+        <div class="manga">
+        <img src="manga6.jpg" alt="Manga 6">
+        <p>Manga 6</p>
+        </div>
+        <div class="manga">
+        <img src="manga7.jpg" alt="Manga 7">
+        <p>Manga 7</p>
+        </div>
+        <div class="manga">
+        <img src="manga8.jpg" alt="Manga 8">
+        <p>Manga 8</p>
+        </div>
+        <div class="manga">
+        <img src="manga9.jpg" alt="Manga 9">
+        <p>Manga 9</p>
+        </div>
+        <div class="manga">
+        <img src="manga10.jpg" alt="Manga 10">
+        <p>Manga 10</p>
+        </div>
+        <button class="fleche droite">&#10095;</button>
+      </div>
+  </section>
+ </main>
+
+ <footer>
+        <p>© 2024 Manga Hub. Tous droits réservés.</p>
+ </footer>
+
+<script>
+  const gauche = document.querySelector(".fleche.gauche");
+  const droite = document.querySelector(".fleche.droite");
+  const liste = document.querySelector(".mangas");
+
+  gauche.addEventListener("click", () => {
+    liste.scrollBy({ left: -800, behavior: "smooth" });
+  });
+
+  droite.addEventListener("click", () => {
+    liste.scrollBy({ left: 800, behavior: "smooth" });
+  });
+</script>
+
+<script>
+const menuBtn = document.querySelector(".menu-btn");
+const menu1 = document.querySelector(".burgerbutton");
+const menu2 = document.querySelector(".burgerbutton2");
+
+menuBtn.addEventListener("click", () => {
+  if (!menu1.classList.contains("show")) {
+    menu1.classList.add("show");
+    setTimeout(() => {
+      menu2.classList.add("show");
+    }, 110); 
+  } else {
+    menu2.classList.remove("show");
+    setTimeout(() => {
+      menu1.classList.remove("show");
+    }, 110); 
+  }
+});
+
+//burger de gauche
+const menuBtnLeft = document.querySelector('.menu-btn-left');
+const dropdownLeft = document.querySelector('.dropdown-left');
+
+menuBtnLeft.addEventListener('click', () => {
+  dropdownLeft.classList.toggle('show');
+});
+
+// Optionnel : refermer le menu si on clique ailleurs
+document.addEventListener('click', (e) => {
+  if (!menuBtnLeft.contains(e.target) && !dropdownLeft.contains(e.target)) {
+    dropdownLeft.classList.remove('show');
+  }
+});
+</script>
+
+
+
+</body>
+</html>

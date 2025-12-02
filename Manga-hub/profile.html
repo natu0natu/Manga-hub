@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Natu's.fr</title>
+    <link rel="stylesheet" href="profile.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media-queries.css">
+</head>
+
+<body>
+<header>
+  <nav>
+       <div class="nav-left">
+         <button class="menu-btn-left">&#9013;</button>
+         <ul class="dropdown-left">
+          <li><a href="profile.html">Profil</a></li>
+          <li><a href="classement.html">Classement</a></li>
+          <li><a href="bibliotheque.html">Bibliothéque</a></li>
+         </ul>
+          <h1 class="natu">
+           <a href="index.html">Natu's</a>
+          </h1>
+       </div>
+
+          <div class="nav-right">
+            <ul class="burgerbutton">
+             <li><a href="inscription.html">Inscription</a></li>
+             <li><a href="connexion.html">Connexion</a></li>
+            </ul>
+          <ul class="burgerbutton2">
+            <li><a href="apropos.html">A propos</a></li>
+            <li><a href="parametres.html">Parametres</a></li>
+          </ul>
+            <form class="search-bar">
+                <input type="text" placeholder="Rechercher un manga..." />
+                <button type="submit"> <img src="pct/ami.png" style="width:30px; height: 30px;"> </button>
+            </form>
+            <button class="menu-btn">&#9776;</button>
+         </div>
+  </nav>
+</header>
+
+ <main>
+  <section class="profil-section">
+    <div class="profil-header">
+      <div class="profil-image">
+        <img src="pct/profil-default.png" alt="Photo de profil" id="profil-picture">
+        <button class="edit-picture-btn">Changer la photo</button>
+      </div>
+      <h2>Mon Profil</h2>
+    </div>
+
+    <div class="profil-infos">
+      <form class="profil-form">
+        <div class="form-group">
+          <label for="age">Âge</label>
+          <input type="number" id="age" name="age" placeholder="Votre âge" min="12" max="120">
+        </div>
+
+        <div class="form-group">
+          <label for="sexe">Sexe</label>
+          <select id="sexe" name="sexe">
+            <option value="">Sélectionnez</option>
+            <option value="homme">Homme</option>
+            <option value="femme">Femme</option>
+            <option value="ne-pas-dire">Ne pas dire</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="about">À propos de moi</label>
+          <textarea id="about" name="about" rows="4" placeholder="Parlez-nous de vos goûts, de vos mangas préférés, etc."></textarea>
+        </div>
+
+        <button type="submit" class="save-btn">Enregistrer</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Section Statistiques -->
+  <section class="stats-section">
+    <h3>Mes Statistiques</h3>
+    <div class="stats-container">
+      <div class="stat-card">
+        <h4>Mangas lus</h4>
+        <p class="stat-number">42</p>
+      </div>
+      <div class="stat-card">
+        <h4>Genres préférés</h4>
+        <div class="genre-stats">
+          <p><span class="genre-name">Shōnen:</span> <span class="genre-number">18</span></p>
+          <p><span class="genre-name">Seinen:</span> <span class="genre-number">12</span></p>
+          <p><span class="genre-name">Shojo:</span> <span class="genre-number">8</span></p>
+          <p><span class="genre-name">Isekai:</span> <span class="genre-number">4</span></p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <h4>Dernier manga lu</h4>
+        <p class="last-manga">One Piece - Tome 105</p>
+      </div>
+    </div>
+  </section>
+     
+ </main>
+
+ <footer>
+        <p>© 2024 Manga Hub. Tous droits réservés.</p>
+ </footer>
+
+<script>
+  const gauche = document.querySelector(".fleche.gauche");
+  const droite = document.querySelector(".fleche.droite");
+  const liste = document.querySelector(".mangas");
+
+  gauche.addEventListener("click", () => {
+    liste.scrollBy({ left: -800, behavior: "smooth" });
+  });
+
+  droite.addEventListener("click", () => {
+    liste.scrollBy({ left: 800, behavior: "smooth" });
+  });
+</script>
+
+<script>
+const menuBtn = document.querySelector(".menu-btn");
+const menu1 = document.querySelector(".burgerbutton");
+const menu2 = document.querySelector(".burgerbutton2");
+
+menuBtn.addEventListener("click", () => {
+  if (!menu1.classList.contains("show")) {
+    menu1.classList.add("show");
+    setTimeout(() => {
+      menu2.classList.add("show");
+    }, 110); 
+  } else {
+    menu2.classList.remove("show");
+    setTimeout(() => {
+      menu1.classList.remove("show");
+    }, 110); 
+  }
+});
+
+//burger de gauche
+const menuBtnLeft = document.querySelector('.menu-btn-left');
+const dropdownLeft = document.querySelector('.dropdown-left');
+
+menuBtnLeft.addEventListener('click', () => {
+  dropdownLeft.classList.toggle('show');
+});
+
+// Optionnel : refermer le menu si on clique ailleurs
+document.addEventListener('click', (e) => {
+  if (!menuBtnLeft.contains(e.target) && !dropdownLeft.contains(e.target)) {
+    dropdownLeft.classList.remove('show');
+  }
+});
+</script>
+
+</body>
+</html>

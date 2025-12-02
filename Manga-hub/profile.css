@@ -1,0 +1,189 @@
+/* Section Profil */
+.profil-section {
+  max-width: 800px;
+  margin: 48px auto 0 auto;
+  background: linear-gradient(120deg, #fffbe9 80%, #e7a15522 100%);
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(139, 92, 42, 0.10);
+  padding: 36px 32px 28px 32px;
+  border: 2px solid #e7a155;
+  text-align: center;
+}
+
+.profil-header {
+  margin-bottom: 24px;
+}
+
+.profil-image img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #a97442;
+  margin-bottom: 12px;
+}
+
+.edit-picture-btn {
+  background: #e7a155;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.edit-picture-btn:hover {
+  background: #a97442;
+}
+
+.profil-section h2 {
+  color: #a97442;
+  font-size: 2rem;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.profil-infos {
+  text-align: left;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.profil-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-group label {
+  color: #7c4a03;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #e7a155;
+  background: #fffbe9;
+  font-size: 1rem;
+  color: #7c4a03;
+  transition: border 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border: 2px solid #a97442;
+  outline: none;
+  background: #fff8e1;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.save-btn {
+  align-self: flex-end;
+  background: linear-gradient(90deg, #a97442 0%, #e7a155 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.save-btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(90deg, #e7a155 0%, #a97442 100%);
+}
+
+/* Section Statistiques */
+.stats-section {
+  max-width: 800px;
+  margin: 32px auto 48px auto;
+  background: linear-gradient(120deg, #fffbe9 80%, #e7a15522 100%);
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(139, 92, 42, 0.10);
+  padding: 24px 32px;
+  border: 2px solid #e7a155;
+}
+
+.stats-section h3 {
+  color: #a97442;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.stats-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.stat-card {
+  flex: 1;
+  min-width: 200px;
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(139, 92, 42, 0.08);
+  border: 1px solid #e7a155;
+}
+
+.stat-card h4 {
+  color: #7c4a03;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #a97442;
+  text-align: center;
+}
+
+.genre-stats p {
+  display: flex;
+  justify-content: space-between;
+  margin: 4px 0;
+  font-size: 0.95rem;
+}
+
+.genre-name {
+  color: #7c4a03;
+  font-weight: 500;
+}
+
+.genre-number {
+  color: #a97442;
+  font-weight: 600;
+}
+
+.last-manga {
+  text-align: center;
+  color: #7c4a03;
+  font-weight: 600;
+  font-style: italic;
+}
+

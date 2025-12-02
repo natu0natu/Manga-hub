@@ -1,0 +1,110 @@
+.connexion-section {
+  max-width: 400px;
+  margin: 48px auto 0 auto;
+  background: linear-gradient(120deg, #fffbe9 80%, #e7a15522 100%);
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(139, 92, 42, 0.10);
+  padding: 36px 32px 28px 32px;
+  border: 2px solid #e7a155;
+  text-align: center;
+}
+
+.connexion-section h2 {
+  color: #a97442;
+  font-size: 2rem;
+  margin-bottom: 24px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.connexion-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.connexion-form label {
+  text-align: left;
+  color: #7c4a03;
+  font-weight: 600;
+  margin-bottom: 4px;
+  margin-left: 2px;
+}
+
+.connexion-form input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #e7a155;
+  background: #fffbe9;
+  font-size: 1rem;
+  color: #7c4a03;
+  transition: border 0.2s;
+}
+
+.connexion-form input:focus {
+  border: 2px solid #a97442;
+  outline: none;
+  background: #fff8e1;
+}
+
+.connexion-form button {
+  background: linear-gradient(90deg, #a97442 0%, #e7a155 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 8px;
+  box-shadow: 0 2px 8px rgba(139, 92, 42, 0.08);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.connexion-form button:hover {
+  background: linear-gradient(90deg, #e7a155 0%, #a97442 100%);
+  transform: translateY(-2px) scale(1.03);
+}
+
+.inscription-lien {
+  margin-top: 12px;
+  font-size: 0.98rem;
+  color: #7c4a03;
+}
+
+.inscription-lien a {
+  color: #a97442;
+  text-decoration: underline;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.inscription-lien a:hover {
+  color: #e7a155;
+}
+
+.error-toast {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 50, 50, 0.9);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+  text-align: center;
+}
+
+/* Style pour les liens désactivés */
+a[href="#"]:not([href="connexion.html"]):not([href="inscription.html"]) {
+  color: #ccc;
+  cursor: pointer;
+  text-decoration: none;
+}

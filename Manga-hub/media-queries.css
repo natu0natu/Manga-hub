@@ -1,0 +1,131 @@
+/* media-queries.css */
+
+/* For screens up to 900px (half a typical desktop width) */
+@media (max-width: 960px) {
+  header {
+    font-size: 1.1rem;
+    padding: 8px 0;
+    margin-bottom: -20px;
+    padding: auto;
+     }
+
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 100%;
+    padding: 0 8px;
+    margin: 0;
+  }
+
+  .MangaHub {
+    margin-left: 0;
+    font-size: 2.3rem;
+    text-align: center;
+    width: 100%;
+  }
+
+  .nav-right {
+    flex-direction: column;
+    gap: 8px;
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .search-bar {
+    margin-right: 0;
+    width: 32%;
+    margin-bottom: 8px;
+  }
+
+  .menu-btn {
+    margin-right: 0;
+    align-self: flex-end;
+  }
+
+  .burgerbutton {
+    right:60px !important;
+    top: 0px;
+    width: 160px;
+    padding: 8px;
+    border-radius: 20px;
+  }
+ 
+  .burgerbutton2 {
+    right: 60px !important;
+    top: 100px;
+    width: 160px;
+    padding: 8px;
+    border-radius: 20px;
+  }
+
+  main {
+    max-width: 98vw;
+    padding: 18px 4px;
+    margin: 0 auto;
+  }
+
+  .presentation {
+    margin-bottom: 24px;
+    padding: 0 4px;
+  }
+
+  .liste-mangas {
+    padding: 10px 4px 6px 4px;
+    margin-bottom: 24px;
+  }
+
+  .mangas {
+    gap: 8px;
+    padding: 6px 0 0 0;
+  }
+
+  .manga {
+    min-width: 160px;
+  }
+
+  .fleche.gauche,
+  .fleche.droite {
+    left: 5px;
+    right: 5px;
+    font-size: 22px;
+    padding: 6px;
+    top: 70%;
+  }
+
+  footer {
+    font-size: 0.8rem;
+    margin-top: 120px;
+    padding: 10px 0;
+  }
+}
+
+/* For screens up to 600px (mobile) */
+@media (max-width: 600px) {
+  header {
+    font-size: 1rem;
+    padding: 4px 0;
+  }
+
+  .MangaHub {
+    font-size: 1.1rem;
+  }
+
+  .search-bar input {
+    font-size: 14px;
+    padding: 6px 4px;
+  }
+
+  .search-bar button {
+    font-size: 16px;
+    padding: 4px 6px;
+  }
+
+  .manga {
+    min-width: 120px;
+  }
+
+  .fleche {
+    font-size: 18px;
+    padding: 4px;
+  }
+}
